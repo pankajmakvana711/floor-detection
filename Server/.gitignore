@@ -96,3 +96,14 @@ media/
 
 # FastAPI
 *.db
+
+uploads/
+outputs/
+
+yolov8n.pt
+*.pt
+
+build/
+dist/
+*.egg-info/
+
